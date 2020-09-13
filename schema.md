@@ -1,4 +1,5 @@
 # users
+
 | column name  | data type | details |
 | ------------- | ------------- |
 | id  | integer  | integer not null, primary key |
