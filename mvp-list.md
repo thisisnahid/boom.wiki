@@ -1,6 +1,6 @@
 # MVP List
 
-This SoundCloud Clone is a music streaming application that allows users to publically share songs (tracks) & playlists that can be listened to, commented on, and liked by others. 
+This SoundCloud Clone is a music streaming application that allows users to publicly share songs (tracks) & playlists that can be listened to, commented on, and liked by others. 
 
 ### 1. Hosting on Heroku (?)
 ### 2. New account creation, login, and guest/demo login (2 days)
