@@ -30,7 +30,7 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 * Logged in users can create a playlist
 * Logged in users can add tracks to, edit, or delete their own playlists
 * Users can view a list of playlists
-### 11. BONUS Likes (10/1-2/2020 2 days) 
+### 11. BONUS Likes (tbd 2 days) 
 * Logged in users can 'like' a track, playlist, or comment
 * The like count is displayed for each track, playlist, & comment
 
