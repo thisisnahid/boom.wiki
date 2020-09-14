@@ -2,32 +2,32 @@
 
 This SoundCloud Clone is a music streaming application that allows users to publicly share songs (tracks) & playlists that can be listened to, commented on, and liked by others. 
 
-### 1. Hosting on Heroku (?)
-### 2. New account creation, login, and guest/demo login (2 days)
+### 1. Hosting on Heroku (9/21/2020)
+### 2. New account creation, login, and guest/demo login (9/21-22/2020 2 days)
 * Users can sign up, sign in, & log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (adding tracks, comments, playlists, & likes)
-### 3. Tracks (CRUD) (2 days)
+### 3. Tracks (CRUD) (9/23-24/2020 2 days)
 * Logged in users can upload tracks
 * Users can view a list of uploaded tracks
 * Logged in users can edit their own existing tracks
-### 4. Comments (2 days)
+### 4. Comments (9/25-26/2020 2 days)
 * Logged in users can create a comment on a track
 * Logged in users can edit or delete existing comment
-### 5. Playlists (2 days) 
+### 5. BONUS Playlists (tbd 2 days) 
 * Logged in users can create a playlist
 * Logged in users can add tracks to, edit, or delete their own playlists
 * Users can view a list of playlists
-### 6. Likes (2 days) 
+### 6. BONUS Likes (10/1-2/2020 2 days) 
 * Logged in users can 'like' a track, playlist, or comment
 * The like count is displayed for each track, playlist, & comment
-### 7. Dashboard & Profile (1 day)
+### 7. Dashboard & Profile (9/27/2020 1 day)
 * Users have a private dashboard of liked tracks
 * Users have a public profile of their own tracks & playlists
-### 8. Soundbar (2 days)
+### 8. Soundbar (9/28-29/2020 2 days)
 * Users have a soundbar that tracks the current track being listened to as well as playback functionality (play, pause, repeat, etc.)
 * Soundbar continues to play track uninterrupted while user navigates through the site
-### 9. Search (1 day)
+### 9. Search (9/30/2020 1 day)
 * Users can search for users, tracks, & playlists through text
-### 10. Production README (0.5 days)
+### 10. Production README (9/30/2020 0.5 days)
 
