@@ -36,23 +36,27 @@
 | column name  | data type | details |
 | :------------- | :-------------: | ------------- |
 | `id`  | integer  | integer not null, primary key |
-| `style`  | string  | not null, indexed |
+| `genre`  | string  | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `style`
+* index on `genre`
 
 # `follows`
 
 | column name  | data type | details |
 | :------------- | :-------------: | ------------- |
 | `id`  | integer  | integer not null, primary key |
+| `user_id` | integer  | not null, indexed, foreign key |
 | `artist_id` | integer  | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `artist_id` references `users`
 * index on `artist_id`
+* `user_id` references `users`
+* index on `user_id`
+* index on `[artist_id, :user_id], unique: true`
 
 # `comments`
 
