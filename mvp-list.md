@@ -14,20 +14,20 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 ### 4. Comments (9/25-26/2020 2 days)
 * Logged in users can create a comment on a track
 * Logged in users can edit or delete existing comment
-### 5. BONUS Playlists (tbd 2 days) 
+### 5. Dashboard & Profile (9/27/2020 1 day)
+* Users have a private dashboard of liked tracks
+* Users have a public profile of their own tracks & playlists
+### 6. Soundbar (9/28-29/2020 2 days)
+* Users have a soundbar that tracks the current track being listened to as well as playback functionality (play, pause, repeat, etc.)
+* Soundbar continues to play track uninterrupted while user navigates through the site
+### 7. Search (9/30/2020 1 day)
+* Users can search for users, tracks, & playlists through text
+### 9. Production README (9/30/2020 0.5 days)
+### 10. BONUS Playlists (tbd 2 days) 
 * Logged in users can create a playlist
 * Logged in users can add tracks to, edit, or delete their own playlists
 * Users can view a list of playlists
-### 6. BONUS Likes (10/1-2/2020 2 days) 
+### 11. BONUS Likes (10/1-2/2020 2 days) 
 * Logged in users can 'like' a track, playlist, or comment
 * The like count is displayed for each track, playlist, & comment
-### 7. Dashboard & Profile (9/27/2020 1 day)
-* Users have a private dashboard of liked tracks
-* Users have a public profile of their own tracks & playlists
-### 8. Soundbar (9/28-29/2020 2 days)
-* Users have a soundbar that tracks the current track being listened to as well as playback functionality (play, pause, repeat, etc.)
-* Soundbar continues to play track uninterrupted while user navigates through the site
-### 9. Search (9/30/2020 1 day)
-* Users can search for users, tracks, & playlists through text
-### 10. Production README (9/30/2020 0.5 days)
 
