@@ -24,7 +24,10 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 ### 7. Dashboard & Profile (1 day)
 * Users have a private dashboard of liked tracks
 * Users have a public profile of their own tracks & playlists
-### 8. Search (1 day)
+### 8. Soundbar (2 days)
+* Users have a soundbar that tracks the current track being listened to as well as playback functionality (play, pause, repeat, etc.)
+* Soundbar continues to play track uninterrupted while user navigates through the site
+### 9. Search (1 day)
 * Users can search for users, tracks, & playlists through text
-### 9. Production README (0.5 days)
+### 10. Production README (0.5 days)
 
