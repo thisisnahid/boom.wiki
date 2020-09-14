@@ -2,29 +2,29 @@
 
 This SoundCloud Clone is a music streaming application that allows users to publically share songs (tracks) & playlists that can be listened to, commented on, and liked by others. 
 
-1. Hosting on Heroku (?)
-2. New account creation, login, and guest/demo login (2 days)
+### 1. Hosting on Heroku (?)
+### 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, & log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (adding tracks, comments, playlists, & likes)
-3. Tracks (CRUD) (2 days)
+### 3. Tracks (CRUD) (2 days)
 * Logged in users can upload tracks
 * Users can view a list of uploaded tracks
 * Logged in users can edit their own existing tracks
-4. Comments (2 days)
+### 4. Comments (2 days)
 * Logged in users can create a comment on a track
 * Logged in users can edit or delete existing comment
-5. Playlists (2 days) 
+### 5. Playlists (2 days) 
 * Logged in users can create a playlist
 * Logged in users can add tracks to, edit, or delete their own playlists
 * Users can view a list of playlists
-6. Likes (2 days) 
+### 6. Likes (2 days) 
 * Logged in users can 'like' a track, playlist, or comment
 * The like count is displayed for each track, playlist, & comment
-7. Dashboard & Profile (1 day)
+### 7. Dashboard & Profile (1 day)
 * Users have a private dashboard of liked tracks
 * Users have a public profile of their own tracks & playlists
-8. Search (1 day)
+### 8. Search (1 day)
 * Users can search for users, tracks, & playlists through text
-9. Production README (0.5 days)
+### 9. Production README (0.5 days)
 
