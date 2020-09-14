@@ -26,7 +26,7 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 * BONUS: Waveforms 
 ### 8. Search (10/1-2/2020 2 days)
 * Users can search for users, tracks, & playlists through text
-### 9. Production README (9/30/2020 0.5 days)
+### 9. Production README (10/2/2020 0.5 days)
 ### 10. BONUS Playlists (tbd 2 days) 
 * Logged in users can create a playlist
 * Logged in users can add tracks to, edit, or delete their own playlists
