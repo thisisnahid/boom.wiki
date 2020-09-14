@@ -21,11 +21,36 @@
 | `id`  | integer  | integer not null, primary key |
 | `title`  | string  | not null, indexed |
 | `artist_id` | integer  | not null, indexed, foreign key |
-| `genre`  | string  | not null |
+| `genre_id`  | integer  | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on `title`
+* `artist_id` references `users`
+* index on `artist_id`
+* `genre_id` references `genres`
+* index on `genre_id`
+
+# `genres`
+
+| column name  | data type | details |
+| :------------- | :-------------: | ------------- |
+| `id`  | integer  | integer not null, primary key |
+| `style`  | string  | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* index on `style`
+
+# `follows`
+
+| column name  | data type | details |
+| :------------- | :-------------: | ------------- |
+| `id`  | integer  | integer not null, primary key |
+| `artist_id` | integer  | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
 * `artist_id` references `users`
 * index on `artist_id`
 
