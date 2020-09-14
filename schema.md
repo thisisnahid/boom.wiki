@@ -76,6 +76,6 @@
 * `track_id` references `tracks`
 * `playlist_id` references `playlists`
 * `comment_id` references `comments`
-* index on `[track_id, user_id], unique: true`
-* index on `[playlist_id, user_id], unique: true`
-* index on `[comment_id, user_id], unique: true`
+* index on `[:track_id, :user_id], unique: true`
+* index on `[:playlist_id, :user_id], unique: true`
+* index on `[:comment_id, :user_id], unique: true`
