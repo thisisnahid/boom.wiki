@@ -11,13 +11,15 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 * Logged in users can upload tracks
 * Users can view a list of uploaded tracks
 * Logged in users can edit their own existing tracks
-### 4. Comments (9/25-26/2020 2 days)
+### 4. Genres & Follows
+* NEEDS TO BE UPDATED (9/25/2020 1 day)
+### 4. Comments (9/26-27/2020 2 days)
 * Logged in users can create a comment on a track
 * Logged in users can edit or delete existing comment
-### 5. Dashboard & Profile (9/27/2020 1 day)
+### 5. Dashboard & Profile (9/28/2020 1 day)
 * Users have a private dashboard of liked tracks
 * Users have a public profile of their own tracks & playlists
-### 6. Soundbar (9/28-29/2020 2 days)
+### 6. Soundbar (9/29/2020 1 day)
 * Users have a soundbar that tracks the current track being listened to as well as playback functionality (play, pause, repeat, etc.)
 * Soundbar continues to play track uninterrupted while user navigates through the site
 ### 7. Search (9/30/2020 1 day)
