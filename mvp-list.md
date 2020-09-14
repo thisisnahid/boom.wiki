@@ -25,7 +25,7 @@ This SoundCloud Clone is a music streaming application that allows users to publ
 * Soundbar continues to play track uninterrupted while user navigates through the site
 * BONUS: Waveforms 
 ### 8. Search (10/1-2/2020 2 days)
-* Users can search for users, tracks, & playlists through text
+* Users can search for users, tracks, & playlists by name, title, or genre
 ### 9. Production README (10/2/2020 0.5 days)
 ### 10. BONUS Playlists (tbd 2 days) 
 * Logged in users can create a playlist
