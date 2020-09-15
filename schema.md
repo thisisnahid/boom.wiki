@@ -60,7 +60,7 @@
 * `follower_id` references `users`
 * index on `user_id`
 * index on `[artist_id, :follower_id], unique: true`
-* `belongs_to :user`
+* `belongs_to :follower` #user
 
 # `comments`
 
