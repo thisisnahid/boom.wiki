@@ -34,7 +34,7 @@
 * `genre_id` references `genres`
 * index on `genre_id`
 * `belong to a user`
-* a track `has many likes, comments, has one genre`
+* `has many likes, comments, has one genre`
 
 # `genres`
 
