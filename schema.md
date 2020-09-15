@@ -33,8 +33,8 @@
 * index on `artist_id`
 * `genre_id` references `genres`
 * index on `genre_id`
-* `belong to a user`
-* `has many likes, comments, has one genre`
+* `belongs_to :user`
+* `has_many likes, comments, has_one genre`
 
 # `genres`
 
@@ -60,7 +60,7 @@
 * `follower_id` references `users`
 * index on `user_id`
 * index on `[artist_id, :follower_id], unique: true`
-* `belongs to a user`
+* `belongs_to :user`
 
 # `comments`
 
@@ -77,8 +77,8 @@
 * index on `track_id`
 * `user_id` references `users`
 * index on `user_id`
-* `belongs to a user and track`
-* a comment `has many replies`
+* `belongs_to :user and :track`
+* `has_many :replies`
 
 # `playlists`
 
@@ -97,8 +97,8 @@
 * index on `user_id`
 * `genre_id` references `genres`
 * index on `genre_id`
-* `belongs to a user`
-* `has many tracks, follows, has one genre`
+* `belongs_to :user`
+* `has_many :tracks, :follows, has_one :genre`
 
 # `likes`
 
@@ -114,5 +114,5 @@
 * `liker_id` references `users`
 * index on `liker_id`
 * `liker` can like a `track, comment,` or `playlist`
-* `belongs to a likable, polymorphic: true`
+* `belongs_to :likable, polymorphic: true`
 * likable types: `track, comment, playlist`
