@@ -27,6 +27,7 @@
         awsUrl: "http://exampleurl.aws.com/3",
         genreId: 4,
         likerIds: [32],
+        playlistIds: [],
       },
       4: {
         id: 4,
@@ -35,6 +36,7 @@
         awsUrl: "http://exampleurl.aws.com/4",
         genreId: 4,
         likerIds: [32],
+        playlistIds: [],
       },
       5: {
         id: 5,
@@ -43,6 +45,7 @@
         awsUrl: "http://exampleurl.aws.com/5",
         genreId: 1,
         likerIds: [11, 32],
+        playlistIds: [60],
        }
      },
     users: {
@@ -172,6 +175,7 @@
         genreId: 3,
         description: "",
         userId: 1,
+        trackIds: [712, 918, 943],
       },
       60: {
         id: 60,
@@ -179,6 +183,7 @@
         genreId: 1,
         description: "All of the essential K-pop dance songs!",
         userId: 88,
+        trackIds: [5, 7, 64, 240, 1002],
       }
     }
   },
