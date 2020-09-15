@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-* `has many tracks, comments, likes, follows, playlists`
+* `has_many :tracks, :comments, :likes, :follows, :playlists`
 
 # `tracks`
 
