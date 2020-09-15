@@ -49,6 +49,7 @@
       11: {
         id: 11,
         username: "Emily_King",
+        email: "emmaking@outlook.com"
         uploadedTrackIds: [3, 4],
         genreId: 4,
         likedTrackIds: [1, 5],    
@@ -61,6 +62,8 @@
       32: {
         id: 32,
         username: "Troye_Sivan",
+        email: "tsivan2000@hotmail.com",
+        description: "I'm from the UK",
         uploadedTrackIds: [1, 2],
         genreId: 3,
         likedTrackIds: [3, 4, 5],   
@@ -73,6 +76,7 @@
       100: {
         id: 100,
         username: "BLACKPINK",
+        email: "blackpinkofficial@blackpink.com",
         tracks: [5],
         genreId: 1,
         imgUrl: "https://static.billboard.com/files/media/j29szj-Blackpink-3hnx-bb05-jz8w-2019-feat-billboard-rtbgstj-nxsh3zz-1548-1024x677.jpg?1"
