@@ -1,5 +1,3 @@
-### WIP
-
 ```
 {
   entities: {
@@ -11,6 +9,7 @@
         awsUrl: "http://exampleurl.aws.com/1",
         genreId: 3,
         likerIds: [11],
+        playlistIds: [],
       },
       2: {
         id: 2,
@@ -19,6 +18,7 @@
         awsUrl: "http://exampleurl.aws.com/2",
         genreId: 3,
         likerIds: [100],
+        playlistIds: [],
       },
       3: {
         id: 3,
