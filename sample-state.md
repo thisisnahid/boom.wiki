@@ -9,7 +9,7 @@
         awsUrl: "http://exampleurl.aws.com/1",
         genreId: 3,
         likerIds: [11],
-        playlistIds: [],
+        playlistIds: [52, 92, 201, 256, 452],
       },
       2: {
         id: 2,
@@ -18,7 +18,7 @@
         awsUrl: "http://exampleurl.aws.com/2",
         genreId: 3,
         likerIds: [100],
-        playlistIds: [],
+        playlistIds: [2],
       },
       3: {
         id: 3,
@@ -36,7 +36,7 @@
         awsUrl: "http://exampleurl.aws.com/4",
         genreId: 4,
         likerIds: [32],
-        playlistIds: [],
+        playlistIds: [1001],
       },
       5: {
         id: 5,
@@ -45,7 +45,7 @@
         awsUrl: "http://exampleurl.aws.com/5",
         genreId: 1,
         likerIds: [11, 32],
-        playlistIds: [60],
+        playlistIds: [60, 501, 235, 283, 480, 789],
        }
      },
     users: {
