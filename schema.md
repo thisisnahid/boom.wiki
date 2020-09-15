@@ -88,7 +88,7 @@
 | `title`  | string  | not null, indexed |
 | `user_id` | integer  | not null, indexed, foreign key |
 | `genre_id`  | integer  | not null, indexed, foreign key |
-| `description`  | string  | not null |
+| `description`  | string  | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
