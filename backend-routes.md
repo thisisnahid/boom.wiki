@@ -30,8 +30,8 @@
 * `DELETE /api/playlists/:id` - removes a playlist
 ### `likes`
 * `POST /api/track/:track_id/likes` - likes a track
-* `DELETE /api/track/:track_id/likes` - likes a track
+* `DELETE /api/track/:track_id/likes` - unlikes a track
 * `POST /api/track/:track_id/comment/:comment_id/likes` - likes a comment
-* `DELETE /api/track/:track_id/comment/:comment_id/likes` - likes a comment
+* `DELETE /api/track/:track_id/comment/:comment_id/likes` - unlikes a comment
 * `POST /api/playlist/:playlist_id/likes` - likes a playlist
-* `DELETE /api/playlist/:playlist_id/likes` - likes a playlist
+* `DELETE /api/playlist/:playlist_id/likes` - unlikes a playlist
