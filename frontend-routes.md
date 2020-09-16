@@ -1,27 +1,27 @@
 Components are organized as follows:
 * `Root`
->* `App`
->>* `NavBar`
->>* (main component goes here)
->>* `Footer`
+    * `App`
+        * `NavBar`
+        * (main component goes here)
+        * `Footer`
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * /
->* Splash
+    * Splash
 * /login
->* SessionForm
+    * SessionForm
 * /signup
->* SessionForm
+    * SessionForm
 * /feed
->* TrackIndex
->>* TrackIndexItem
+    * TrackIndex
+        * TrackIndexItem
 * /users/:userId
->* ProfileComponent
->* TrackIndex
->>* TrackIndexItem
+    * ProfileComponent
+    * TrackIndex
+        * TrackIndexItem
 * /tracks/new
->* TrackForm
+    * TrackForm
 * /tracks/:trackId
->* TrackShow
+    * TrackShow
 * /tracks/:trackId/edit
->* TrackForm
+    * TrackForm
