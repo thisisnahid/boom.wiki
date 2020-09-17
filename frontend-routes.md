@@ -5,6 +5,7 @@ Components are organized as follows:
         * (main component goes here)
         * `Footer`
         * `Playbar`
+
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
