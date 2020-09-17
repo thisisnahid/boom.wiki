@@ -4,6 +4,7 @@ Components are organized as follows:
         * `NavBar`
         * (main component goes here)
         * `Footer`
+        * `Playbar`
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
@@ -27,9 +28,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `TrackForm`
 * `/likes/:likeId`
     * `LikeForm`
-* when logged in:
-    * `PlayBar`
-        * `PlayBarControls`
 ### BONUS
 * `/playlists/new`
     * `PlaylistForm`
