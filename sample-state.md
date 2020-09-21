@@ -8,8 +8,7 @@
         artistId: 32,
         awsUrl: "http://exampleurl.aws.com/1",
         genreId: 3,
-        likerIds: [11, 55, 254, 327, 891],
-        playlistIds: [52, 92, 201, 256, 452],
+        likerCount: 25,
       },
       2: {
         id: 2,
@@ -17,8 +16,7 @@
         artistId: 32,
         awsUrl: "http://exampleurl.aws.com/2",
         genreId: 3,
-        likerIds: [100, 254, 327],
-        playlistIds: [2],
+        likerCount: 5909,
       },
       3: {
         id: 3,
@@ -26,8 +24,7 @@
         artistId: 11,
         awsUrl: "http://exampleurl.aws.com/3",
         genreId: 4,
-        likerIds: [32, 98],
-        playlistIds: [],
+        likerCount: 234,
       },
       4: {
         id: 4,
@@ -35,8 +32,7 @@
         artistId: 11,
         awsUrl: "http://exampleurl.aws.com/4",
         genreId: 4,
-        likerIds: [32, 47, 289, 572, 921],
-        playlistIds: [1001],
+        likerCount: 645,
       },
       5: {
         id: 5,
@@ -44,8 +40,7 @@
         artistId: 100,
         awsUrl: "http://exampleurl.aws.com/5",
         genreId: 1,
-        likerIds: [11, 32, 789, 821, 920],
-        playlistIds: [60, 501, 235, 283, 480],
+        likerCount: 100354,
        }
      },
     users: {
@@ -54,6 +49,7 @@
         username: "Emily_King",
         email: "emmaking@outlook.com"
         uploadedTrackIds: [3, 4],
+        imgUrl: "https://media.npr.org/assets/img/2019/01/22/emily-king_sq-4bb5e219bedf5097c23e473b352c279a3ca18ec8.jpg",
         likedTrackIds: [1, 5],    
         likedPlaylistIds: [220],
         playlistIds: [],
@@ -67,6 +63,7 @@
         email: "tsivan2000@hotmail.com",
         description: "I'm from the UK",
         uploadedTrackIds: [1, 2],
+        imgUrl: "https://upload.wikimedia.org/wikipedia/en/1/1e/Troye_Sivan_-_Bloom_%28Official_Album_Cover%29.png",
         likedTrackIds: [3, 4, 5],   
         likedPlaylistIds: [220],
         playlistIds: [1],    
@@ -78,7 +75,8 @@
         id: 100,
         username: "BLACKPINK",
         email: "blackpinkofficial@blackpink.com",
-        tracks: [5],
+        description: "",
+        uploadedTrackIds: [5],
         imgUrl: "https://static.billboard.com/files/media/j29szj-Blackpink-3hnx-bb05-jz8w-2019-feat-billboard-rtbgstj-nxsh3zz-1548-1024x677.jpg?1"
         likedTrackIds: [2], 
         likedPlaylistIds: [],
@@ -176,6 +174,7 @@
         description: "",
         userId: 1,
         trackIds: [712, 918, 943],
+        likerCount: 1003546541,
       },
       60: {
         id: 60,
@@ -184,6 +183,7 @@
         description: "All of the essential K-pop dance songs!",
         userId: 88,
         trackIds: [5, 7, 64, 240, 1002],
+        likerCount: 546872,
       }
     }
   },
