@@ -5,6 +5,7 @@
 | `id`  | integer  | not null, primary key |
 | `email`  | string  | not null, indexed, unique |
 | `username` | string  | not null, indexed, unique |
+| `img_url`  | string  | optional |
 | `description`  | string  | optional |
 | `password_digest`  | string  | not null |
 | `session_token` | string | not null, indexed, unique |
