@@ -10,10 +10,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/`
     * `Splash`
-* `/login`
-    * `SessionForm`
-* `/signup`
-    * `SessionForm`
 * `/discover`
     * `TrackIndex`(randomly ordered)
         * `TrackIndexItem`
@@ -21,14 +17,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `ProfileComponent`
     * `TrackIndex`
         * `TrackIndexItem`
-    * `PlaylistIndex`
-        * `PlaylistIndexItem`
+    * `FollowersIndex`
+        * `FollowersIndexItem`
+    * `FollowingsIndex`
+        * `FollowingsIndexItem`
+* `/tracks/:trackId`
+    * `TrackShow`
+        * `CommentIndex`
+            * `CommentIndexItem`
 * `/tracks/upload`
     * `TrackForm`
 * `/tracks/:trackId/edit`
     * `TrackForm`
-* `/likes/:likeId`
-    * `LikeForm`
+
 ### BONUS
 * `/playlists/new`
     * `PlaylistForm`
